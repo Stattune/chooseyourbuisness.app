@@ -1,0 +1,9 @@
+{
+  "name": "zenvora-storefront",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ZENVORA static storefront website",
+  "scripts": {
+    "dev": "npx --yes serve ."
+  }
+}
